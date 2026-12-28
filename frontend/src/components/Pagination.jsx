@@ -3,12 +3,14 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 export function Pagination({ page, totalPages, total, onPageChange }) {
   if (!totalPages || totalPages <= 1) {
     return total > 0 ? (
-      <div className="text-xs text-slate-500 font-medium">Showing {total} item(s)</div>
+      <div className="inline-block bg-white/95 px-3.5 py-2 rounded-xl border border-blue-200/40 text-xs text-slate-600 font-medium shadow-sm">
+        Showing {total} item(s)
+      </div>
     ) : null;
   }
 
   return (
-    <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-slate-100">
+    <div className="flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/95 px-4 py-3 rounded-xl border border-blue-200/40 shadow-sm">
       <p className="text-xs text-slate-500 font-medium">
         Page <span className="font-bold text-navy-900">{page}</span> of{" "}
         <span className="font-bold text-navy-900">{totalPages}</span> ({total} total records)

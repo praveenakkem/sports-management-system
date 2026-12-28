@@ -52,8 +52,8 @@ export function RegisterPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-navy-950 via-navy-900 to-blue-950 p-6">
-      <div className="w-full max-w-lg bg-white rounded-3xl shadow-2xl border border-slate-200 p-8">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-[#050c1d] via-[#0a1936] to-[#0044cc] p-6">
+      <div className="w-full max-w-lg bg-white/95 backdrop-blur-md rounded-3xl shadow-2xl shadow-blue-950/60 border border-blue-400/30 p-8">
         <div className="flex items-center gap-3 mb-5">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-orange-500 flex items-center justify-center">
             <Trophy className="w-5 h-5 text-white" />

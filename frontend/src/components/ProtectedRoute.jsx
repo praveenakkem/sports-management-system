@@ -7,7 +7,7 @@ export function ProtectedRoute({ adminOnly = false }) {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50">
+      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-[#050c1d] via-[#0a1936] to-[#0044cc]">
         <LoadingSpinner label="Verifying session..." />
       </div>
     );

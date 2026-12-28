@@ -5,6 +5,8 @@
 @layer base {
   body {
     font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #050c1d 0%, #0a1936 55%, #0044cc 100%);
+    background-attachment: fixed;
   }
 }
 

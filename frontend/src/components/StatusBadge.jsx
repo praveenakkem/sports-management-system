@@ -33,8 +33,8 @@ export function StatusBadge({ status }) {
 
 export function LoadingSpinner({ label = "Loading data..." }) {
   return (
-    <div className="flex flex-col items-center justify-center py-12 text-slate-500">
-      <Loader2 className="w-8 h-8 animate-spin text-blue-600 mb-3" />
+    <div className="flex flex-col items-center justify-center py-12 bg-white/95 rounded-2xl border border-blue-200/40 text-slate-600 shadow-sm">
+      <Loader2 className="w-8 h-8 animate-spin text-[#0066ff] mb-3" />
       <p className="text-sm font-medium">{label}</p>
     </div>
   );

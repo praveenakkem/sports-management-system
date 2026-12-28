@@ -42,11 +42,11 @@ export function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex bg-navy-950">
+    <div className="min-h-screen flex bg-gradient-to-br from-[#050c1d] via-[#0a1936] to-[#0044cc]">
       {/* Left Hero Panel */}
-      <div className="hidden lg:flex lg:w-1/2 flex-col justify-between p-12 bg-gradient-to-br from-navy-900 via-navy-800 to-blue-950 text-white relative overflow-hidden">
-        <div className="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl" />
-        <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-orange-500/15 rounded-full blur-3xl" />
+      <div className="hidden lg:flex lg:w-1/2 flex-col justify-between p-12 bg-gradient-to-br from-[#050c1d] via-[#0b1f48] to-[#0055ff]/75 text-white relative overflow-hidden border-r border-blue-500/20">
+        <div className="absolute -top-24 -right-24 w-96 h-96 bg-[#0066ff]/30 rounded-full blur-3xl" />
+        <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl" />
 
         <div className="relative z-10 flex items-center gap-3">
           <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-500 to-orange-500 flex items-center justify-center shadow-lg">
@@ -75,8 +75,9 @@ export function LoginPage() {
       </div>
 
       {/* Right Auth Form */}
-      <div className="flex-1 flex items-center justify-center p-6 sm:p-10 bg-slate-50">
-        <div className="w-full max-w-md bg-white rounded-3xl shadow-xl border border-slate-200 p-8">
+      <div className="flex-1 flex items-center justify-center p-6 sm:p-10 bg-gradient-to-br from-[#050c1d] via-[#0a1936] to-[#0044cc] relative overflow-hidden">
+        <div className="absolute top-12 right-12 w-72 h-72 bg-[#0066ff]/25 rounded-full blur-3xl pointer-events-none" />
+        <div className="relative z-10 w-full max-w-md bg-white/95 backdrop-blur-md rounded-3xl shadow-2xl shadow-blue-950/60 border border-blue-400/30 p-8">
           <div className="lg:hidden flex items-center gap-2.5 mb-6">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-orange-500 flex items-center justify-center">
               <Trophy className="w-5 h-5 text-white" />
